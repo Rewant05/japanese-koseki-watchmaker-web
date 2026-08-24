@@ -14,7 +14,7 @@ export default function CraftsmanshipPage() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center mb-24">
           <div className="relative aspect-[4/5] w-full">
             <Image
-              src="https://images.unsplash.com/photo-1509650085816-c95610ec1f21?q=80&w=2070&auto=format&fit=crop"
+              src="https://images.unsplash.com/photo-1542496658-e33a6d0d50f6?q=80&w=2070&auto=format&fit=crop"
               alt="時計ケースの研磨"
               fill
               className="object-cover grayscale"
@@ -43,7 +43,7 @@ export default function CraftsmanshipPage() {
           </div>
           <div className="order-1 md:order-2 relative aspect-[4/5] w-full">
             <Image
-              src="https://images.unsplash.com/photo-1501183638710-841dd1904471?q=80&w=2070&auto=format&fit=crop"
+              src="https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?q=80&w=1974&auto=format&fit=crop"
               alt="文字盤の製作"
               fill
               className="object-cover grayscale"

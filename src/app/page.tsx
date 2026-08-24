@@ -14,6 +14,7 @@ export default function Home() {
           alt="恒石の時計"
           fill
           priority
+          quality={60}
           className="object-cover opacity-40 mix-blend-luminosity"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-charcoal via-transparent to-charcoal/30"></div>
@@ -38,6 +39,8 @@ export default function Home() {
               src={signatureWatch.image}
               alt={signatureWatch.name}
               fill
+              priority
+              quality={60}
               className="object-cover hover:scale-105 transition-transform duration-1000 ease-out"
             />
           </div>

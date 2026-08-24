@@ -1,11 +1,11 @@
 export const watches = [
   {
     id: "shin-chronograph",
-    name: "真 (SHIN) クロノグラフ",
-    collection: "真 (SHIN)",
+    name: "真 クロノグラフ",
+    collection: "真",
     slug: "shin-chronograph",
     price: "¥1,250,000",
-    description: "「真（SHIN）クロノグラフ」は、複雑な文字盤と抑制されたエレガンスのバランスをとる、私たちの機械式精度の頂点です。日本の伝統的な建築の厳格な規律にインスパイアされています。",
+    description: "「真」クロノグラフは、複雑な文字盤と抑制されたエレガンスのバランスをとる、私たちの機械式精度の頂点です。日本の伝統的な建築の厳格な規律にインスパイアされています。",
     image: "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?q=80&w=2080&auto=format&fit=crop",
     details: {
       movement: "キャリバー 一型 自動巻きクロノグラフ",
@@ -20,11 +20,11 @@ export const watches = [
   },
   {
     id: "ko-minimalist",
-    name: "光 (KŌ) ミニマリスト",
-    collection: "光 (KŌ)",
+    name: "光 ミニマリスト",
+    collection: "光",
     slug: "ko-minimalist",
     price: "¥780,000",
-    description: "すべての余分なものを削ぎ落とし、計時の純粋な本質を明らかにする「光（KŌ）」。ブルースチールの針と絶対的な精度だけが強調された、完璧なアイボリーの文字盤です。",
+    description: "すべての余分なものを削ぎ落とし、計時の純粋な本質を明らかにする「光」。ブルースチールの針と絶対的な精度だけが強調された、完璧なアイボリーの文字盤です。",
     image: "https://images.unsplash.com/photo-1542496658-e33a6d0d50f6?q=80&w=2070&auto=format&fit=crop",
     details: {
       movement: "キャリバー 二型 手巻き",
@@ -39,11 +39,11 @@ export const watches = [
   },
   {
     id: "tsuki-moonphase",
-    name: "月 (TSUKI) ムーンフェイズ",
-    collection: "月 (TSUKI)",
+    name: "月 ムーンフェイズ",
+    collection: "月",
     slug: "tsuki-moonphase",
     price: "¥1,850,000",
-    description: "東京の秋の夜空に浮かぶ月にインスパイアされた「月（TSUKI）」。深い黄昏のインディゴの文字盤に、細心の注意を払って作られたムーンフェイズ機構が組み込まれています。",
+    description: "東京の秋の夜空に浮かぶ月にインスパイアされた「月」。深い黄昏のインディゴの文字盤に、細心の注意を払って作られたムーンフェイズ機構が組み込まれています。",
     image: "https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?q=80&w=1974&auto=format&fit=crop",
     details: {
       movement: "キャリバー 三型 自動巻き ムーンフェイズ・モジュール搭載",
@@ -58,11 +58,11 @@ export const watches = [
   },
   {
     id: "kage-diver",
-    name: "影 (KAGE) ダイバー",
-    collection: "影 (KAGE)",
+    name: "影 ダイバー",
+    collection: "影",
     slug: "kage-diver",
     price: "¥980,000",
-    description: "「影（KAGE）」。恒石に期待される洗練されたプロポーションを維持しながらも、堅牢で視認性の高いダイバーズウォッチです。深海のために設計され、水面のためにデザインされました。",
+    description: "「影」。恒石に期待される洗練されたプロポーションを維持しながらも、堅牢で視認性の高いダイバーズウォッチです。深海のために設計され、水面のためにデザインされました。",
     image: "https://images.unsplash.com/photo-1622434641406-a158123450f9?q=80&w=1988&auto=format&fit=crop",
     details: {
       movement: "キャリバー 四型 自動巻き",
@@ -79,22 +79,22 @@ export const watches = [
 
 export const collections = [
   {
-    name: "真 (SHIN)",
+    name: "真",
     description: "建築的な抑制をもって表現された複雑なメカニズム。",
     image: "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?q=80&w=2080&auto=format&fit=crop",
   },
   {
-    name: "光 (KŌ)",
+    name: "光",
     description: "すべての余分なものを削ぎ落とした、時間の絶対的な純粋さ。",
     image: "https://images.unsplash.com/photo-1542496658-e33a6d0d50f6?q=80&w=2070&auto=format&fit=crop",
   },
   {
-    name: "月 (TSUKI)",
+    name: "月",
     description: "天体のリズムを讃える詩的なコンプリケーション。",
     image: "https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?q=80&w=1974&auto=format&fit=crop",
   },
   {
-    name: "影 (KAGE)",
+    name: "影",
     description: "光と影によって定義される堅牢なツールウォッチ。",
     image: "https://images.unsplash.com/photo-1622434641406-a158123450f9?q=80&w=1988&auto=format&fit=crop",
   }

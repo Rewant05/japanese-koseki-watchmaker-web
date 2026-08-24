@@ -24,9 +24,9 @@ export function Footer() {
             <h4 className="text-xs tracking-widest text-copper-light mb-6">コレクション</h4>
             <ul className="space-y-3 text-sm">
               <li><Link href="/watches" className="hover:text-ivory transition-colors">すべての時計</Link></li>
-              <li><Link href="/collections" className="hover:text-ivory transition-colors">真 (SHIN) クロノグラフ</Link></li>
-              <li><Link href="/collections" className="hover:text-ivory transition-colors">光 (KŌ) ミニマリスト</Link></li>
-              <li><Link href="/collections" className="hover:text-ivory transition-colors">月 (TSUKI) ムーンフェイズ</Link></li>
+              <li><Link href="/collections" className="hover:text-ivory transition-colors">真 クロノグラフ</Link></li>
+              <li><Link href="/collections" className="hover:text-ivory transition-colors">光 ミニマリスト</Link></li>
+              <li><Link href="/collections" className="hover:text-ivory transition-colors">月 ムーンフェイズ</Link></li>
             </ul>
           </div>
 
